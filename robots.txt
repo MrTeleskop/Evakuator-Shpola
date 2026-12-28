@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://evakuator-shpola.mrteleskop.com/sitemap.xml
